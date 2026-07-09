@@ -1,5 +1,5 @@
 # Git-GitHub-Concepts in detail
-1. What is Git?
+# 1. What is Git?
 Git is a Version Control System (VCS).
 It tracks changes in your project.
 It keeps the complete history of your project.
@@ -10,7 +10,7 @@ Simple definition:
 
 Git is software that tracks and stores different versions of your project.
 
-2. What is GitHub?
+# 2. What is GitHub?
 
 GitHub is an online platform that hosts Git repositories.
 
@@ -26,20 +26,20 @@ Simple definition
 
 GitHub stores Git repositories online.
 
-3. Git vs GitHub
+# 3. Git vs GitHub
 Git	GitHub
 Software	Website
 Tracks versions	Stores repositories online
 Works locally	Works online
 Can work without internet	Needs internet for syncing
-4. Repository (Repo)
+# 4. Repository (Repo)
 
 Repository = Project managed by Git.
 
 Example
 
 Calculator/
-5. Local Repository
+# 5. Local Repository
 
 Stored on
 
@@ -49,13 +49,13 @@ Contains
 
 Project
 .git folder
-6. Remote Repository
+# 6. Remote Repository
 
 Stored on
 
 ✔ GitHub
 
-7. .git Folder
+# 7. .git Folder
 
 Created using
 
@@ -70,7 +70,7 @@ Git configuration
 
 Git actually works using this hidden folder.
 
-8. Git Lifecycle
+# 8. Git Lifecycle
 Write Code
 
 ↓
@@ -104,7 +104,7 @@ git push
 ↓
 
 GitHub
-9. git init
+# 9. git init
 git init
 
 Meaning
@@ -114,7 +114,7 @@ Start Git inside a project.
 Creates
 
 .git
-10. git status
+# 10. git status
 git status
 
 Shows
@@ -123,7 +123,7 @@ modified files
 staged files
 untracked files
 current branch
-11. git add
+# 11. git add
 git add .
 
 Moves changes to the staging area.
@@ -132,7 +132,7 @@ Git now knows
 
 Include these changes in the next commit.
 
-12. Staging Area
+# 12. Staging Area
 
 Temporary area before commit.
 
@@ -145,7 +145,7 @@ Staging Area
 ↓
 
 Commit
-13. git commit
+# 13. git commit
 git commit -m "Added Login"
 
 Creates a snapshot.
@@ -158,7 +158,7 @@ Commit is stored
 
 Not on GitHub.
 
-14. Local vs GitHub
+# 14. Local vs GitHub
 
 After
 
@@ -180,12 +180,12 @@ Project
 
 ✔ GitHub
 
-15. git push
+# 15. git push
 git push origin main
 
 Uploads commits to GitHub.
 
-16. origin
+# 16. origin
 
 Origin is the alias (nickname) of the remote repository.
 
@@ -196,13 +196,13 @@ origin
 ↓
 
 https://github.com/Priye/Calculator.git
-17. main
+# 17. main
 
 Default branch.
 
 Usually the official branch.
 
-18. Branch
+# 18. Branch
 
 A branch is another line of development.
 
@@ -216,7 +216,7 @@ login-feature
 
 Allows experimentation without affecting main.
 
-19. Current Branch
+# 19. Current Branch
 git branch
 
 Example
@@ -227,7 +227,7 @@ means current branch.
 
 You can work on only one branch at a time.
 
-20. Create Branch
+# 20. Create Branch
 git branch login-feature
 
 or
@@ -237,24 +237,24 @@ git checkout -b login-feature
 or
 
 git switch -c login-feature
-21. Switch Branch
+# 21. Switch Branch
 git checkout login-feature
 
 or
 
 git switch login-feature
-22. Rename Branch
+# 22. Rename Branch
 git branch -m main
 
 Renames the branch.
 
-23. Delete Branch
+# 23. Delete Branch
 git branch -d login-feature
 
 Force
 
 git branch -D login-feature
-24. Detached HEAD
+# 24. Detached HEAD
 
 Example
 
@@ -267,7 +267,7 @@ You are not on any branch.
 Return
 
 git switch main
-25. Clone
+# 25. Clone
 git clone <url>
 
 Automatically
@@ -289,7 +289,7 @@ git init
 or
 
 git remote add origin
-26. git remote add origin
+# 26. git remote add origin
 git remote add origin <url>
 
 Meaning
@@ -298,11 +298,11 @@ Connect local repository to GitHub.
 
 Used only when creating a new project.
 
-27. git remote -v
+# 27. git remote -v
 
 Shows connected repositories.
 
-28. git push -u origin main
+# 28. git push -u origin main
 
 First push.
 
@@ -322,7 +322,7 @@ git push
 
 is enough.
 
-29. Fork
+# 29. Fork
 
 Fork is a GitHub feature.
 
@@ -337,7 +337,7 @@ Fork
 ↓
 
 Your Repository
-30. Pull Request
+# 30. Pull Request
 
 A request
 
@@ -366,17 +366,17 @@ Review
 ↓
 
 Merge
-31. Merge
+# 31. Merge
 
 Combines two branches.
 
-32. Merge Conflict
+# 32. Merge Conflict
 
 Occurs when two people edit the same lines.
 
 Git asks which version to keep.
 
-33. git pull
+# 33. git pull
 git pull
 
 Downloads
@@ -385,42 +385,42 @@ Merges
 
 latest changes.
 
-34. git fetch
+# 34. git fetch
 git fetch
 
 Downloads latest changes.
 
 Does NOT merge.
 
-35. git log
+# 35. git log
 git log
 
 Shows commit history.
 
-36. git diff
+# 36. git diff
 git diff
 
 Shows changes before commit.
 
-37. git restore
+# 37. git restore
 git restore filename
 
 Undo uncommitted changes.
 
-38. git show
+# 38. git show
 git show
 
 Shows details of a commit.
 
-39. git remote remove origin
+# 39. git remote remove origin
 
 Removes remote connection.
 
-40. git remote set-url origin
+# 40. git remote set-url origin
 
 Changes GitHub repository URL.
 
-41. Company Workflow
+# 41. Company Workflow
 Clone Repository
 
 ↓
